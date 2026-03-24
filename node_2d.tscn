@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dq8afs43hwyrc"]
+
+[ext_resource type="PackedScene" uid="uid://bhl54nuynww20" path="res://area_2d.tscn" id="1_0e48y"]
+[ext_resource type="PackedScene" uid="uid://crdtvvl8mw24r" path="res://proj.tscn" id="2_epypp"]
+[ext_resource type="PackedScene" uid="uid://nml6lhqarsrc" path="res://Tewi.tscn" id="3_epypp"]
+
+[node name="Node2D" type="Node2D" unique_id=1483962513]
+
+[node name="CharacterBody2D" parent="." unique_id=1037965402 instance=ExtResource("1_0e48y")]
+position = Vector2(229, 566)
+
+[node name="Node2D" parent="." unique_id=1864066321 instance=ExtResource("2_epypp")]
+position = Vector2(228, 541)
+
+[node name="Node2D2" parent="." unique_id=1054668970 instance=ExtResource("3_epypp")]
+position = Vector2(448, -81)
