@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://bihxonb4s6btj"]
+
+[ext_resource type="Script" uid="uid://55h2a1fu28w6" path="res://tewi.gd" id="1_h0a4f"]
+[ext_resource type="PackedScene" uid="uid://d28lr3jihxxql" path="res://Actors/bullet_spawn.tscn" id="2_h0a4f"]
+[ext_resource type="Texture2D" uid="uid://bsby5p0qihqci" path="res://tewi.png" id="3_nciel"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yeey1"]
+atlas = ExtResource("3_nciel")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rkd7o"]
+atlas = ExtResource("3_nciel")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pm0jo"]
+atlas = ExtResource("3_nciel")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oa4i1"]
+atlas = ExtResource("3_nciel")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xlb2b"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yeey1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rkd7o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pm0jo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oa4i1")
+}],
+"loop": true,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rkd7o"]
+size = Vector2(38, 58)
+
+[node name="Tewi" type="Node2D" unique_id=1054668970]
+script = ExtResource("1_h0a4f")
+trail = ExtResource("2_h0a4f")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1396985339]
+sprite_frames = SubResource("SpriteFrames_xlb2b")
+autoplay = "default"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2088342129]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1420023650]
+position = Vector2(1, 2)
+shape = SubResource("RectangleShape2D_rkd7o")

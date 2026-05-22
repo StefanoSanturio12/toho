@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c6qj7vuxacg16"]
+
+[ext_resource type="Script" uid="uid://d0bjojhj2rr6h" path="res://projectileee.gd" id="1_sb7oe"]
+[ext_resource type="Texture2D" uid="uid://copiuk14i1fhv" path="res://reimu.png" id="2_biyrg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_m7gu8"]
+radius = 8.062258
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gbkti"]
+atlas = ExtResource("2_biyrg")
+region = Rect2(131.735, 202.79544, 6.6115723, 11.547516)
+
+[node name="Node2D" type="Area2D" unique_id=1864066321]
+rotation = 0.00071876805
+script = ExtResource("1_sb7oe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=62061137]
+shape = SubResource("CircleShape2D_m7gu8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=66123455]
+scale = Vector2(0.99236643, 1)
+texture = SubResource("AtlasTexture_gbkti")

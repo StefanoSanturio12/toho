@@ -10,7 +10,7 @@ radius = 8.062258
 atlas = ExtResource("2_wu2dx")
 region = Rect2(131.735, 202.79544, 6.6115723, 11.547516)
 
-[node name="Node2D" type="Area2D" unique_id=1864066321]
+[node name="Projectile" type="Area2D" unique_id=1864066321]
 script = ExtResource("1_1k7on")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=62061137]

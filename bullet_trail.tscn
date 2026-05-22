@@ -2,9 +2,11 @@
 
 [ext_resource type="Texture2D" uid="uid://cqpykep67vtqq" path="res://icon.svg" id="1_aedkx"]
 [ext_resource type="Script" uid="uid://bbrf7330f5v6b" path="res://bullet_trail.gd" id="1_ixvrr"]
+[ext_resource type="PackedScene" uid="uid://cskwmyn5vgtuv" path="res://enemyproj.tscn" id="2_vk3oa"]
 
-[node name="BulletTrail" type="Node2D" unique_id=1061159709]
+[node name="BulletSpawn" type="Node2D" unique_id=1061159709]
 script = ExtResource("1_ixvrr")
+projectile = ExtResource("2_vk3oa")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1119929122]
 position = Vector2(-3.8146973e-06, 0)
